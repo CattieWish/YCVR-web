@@ -125,6 +125,15 @@
       "pools": "pools_weekly_202621",
       "cloze": "cloze_weekly_202621",
       "material": "weekly_202621.md"
+    },
+    {
+      "id": "202622",
+      "short": "W14",
+      "title": "学期第 14 周词汇",
+      "subtitle": "2026 秋季学期 · 第 15 期",
+      "pools": "pools_weekly_202622",
+      "cloze": "cloze_weekly_202622",
+      "material": "weekly_202622.md"
     }
   ]
 }

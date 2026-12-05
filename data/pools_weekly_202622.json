@@ -1,0 +1,342 @@
+{
+  "BASE": [
+    "alarm",
+    "alert",
+    "alien",
+    "alienate",
+    "assume",
+    "bilingual",
+    "bridge",
+    "build",
+    "catch",
+    "confront",
+    "conservative",
+    "conservatively",
+    "contradict",
+    "convention",
+    "conventional",
+    "costume",
+    "credit",
+    "date",
+    "decisive",
+    "dexter",
+    "dexterity",
+    "enclose",
+    "enough",
+    "equip",
+    "gap",
+    "hold",
+    "identical",
+    "marine",
+    "max",
+    "monitor",
+    "monolingual",
+    "nursing",
+    "other-worldly",
+    "outpace",
+    "pivot",
+    "pivotal",
+    "practice",
+    "procrastinate",
+    "procrastination",
+    "profile",
+    "reach",
+    "relative",
+    "restrict",
+    "siren",
+    "stationary",
+    "stationery",
+    "structure",
+    "trade",
+    "unconventional",
+    "unnoticed",
+    "wrap"
+  ],
+  "PLURAL": [
+    "alerts",
+    "bilinguals",
+    "conservatives",
+    "conventions",
+    "gaps",
+    "marines",
+    "monolinguals",
+    "wraps"
+  ],
+  "THIRD": [
+    "alerts"
+  ],
+  "ING": [
+    "equipping"
+  ],
+  "PAST": [
+    "contradicted",
+    "credited",
+    "dated",
+    "enclosed",
+    "held",
+    "maxed",
+    "outpaced",
+    "procrastinated",
+    "reached",
+    "traded",
+    "wrapped"
+  ],
+  "COMP": [],
+  "SUPER": [],
+  "DICT": {
+    "alarm": "n. 警报；警报器；闹钟 / v. 使惊恐；使担忧",
+    "alert": "adj. 警觉的；留意的 / v. 提醒；使警觉 / n. 警报；警戒",
+    "alien": "n. 外星人；外国人 / adj. 外星的；陌生的；格格不入的",
+    "alienate": "v. 使疏远；使不再支持",
+    "assume": "v. 假定；认为 / 承担 / 夺取 / 呈现",
+    "bilingual": "adj. 双语的 / n. 双语者",
+    "bridge": "n. 桥；桥梁 / v. 弥合；消除（分歧）；连接",
+    "build": "v. 建造；在……基础上发展（build on） / n. 体格；身材",
+    "catch": "v. 捕捉；抓住 / n. 隐藏的问题；陷阱；捕获物",
+    "confront": "v. 面对；正视 / 使面临；遭遇",
+    "conservative": "adj. 保守的；传统的 / n. 保守的人；保守派",
+    "conservatively": "adv. 保守地；谨慎地",
+    "contradict": "v. 反驳；否认；与……矛盾",
+    "convention": "n. 惯例；传统做法；大会",
+    "conventional": "adj. 传统的；常规的",
+    "costume": "n. 服装；戏服",
+    "credit": "n. 信用；赊购；赞扬 / v. 把……归功于；把……记入贷方",
+    "date": "n. 日期；日子 / v. 确定……的年代；标注日期；追溯到（date back）",
+    "decisive": "adj. 决定性的；关键的 / 果断的",
+    "dexter": "adj. 右侧的；右边的（较罕用）",
+    "dexterity": "n. 灵巧；敏捷；熟练",
+    "enclose": "v. 围住；把……围起来；随……附上",
+    "enough": "adj. 足够的；充分的 / adv. 足够地；充分地",
+    "equip": "v. 装备；配备；使具备",
+    "gap": "n. 间隔；缺口；差距",
+    "hold": "v. 抑制；控制；阻挡；握住 / n. 抓握；握住",
+    "identical": "adj. 完全相同的；同一的",
+    "marine": "adj. 海洋的；海生的 / n. 海军陆战队士兵",
+    "max": "n. 最大值；上限 / adj. 最大的；最高的（非正式） / v. 达到上限；用光（max out）",
+    "monitor": "v. 监控；监测 / n. 显示器；屏幕；班长",
+    "monolingual": "adj. 单语的；只说一种语言的 / n. 只说一种语言的人",
+    "nursing": "n. 护理 / adj. 护理的",
+    "other-worldly": "adj. 超凡脱俗的；出世的；梦幻般的",
+    "outpace": "v. 超过；比……发展得快",
+    "pivot": "n. 支点；中心；核心 / v. 以……为中心旋转；转向",
+    "pivotal": "adj. 关键的；核心的",
+    "practice": "n. 练习；实践；行医；惯例 / v. 练习；行医；执业",
+    "procrastinate": "v. 拖延；耽搁",
+    "procrastination": "n. 拖延",
+    "profile": "n. 公众形象；公众关注度；曝光度",
+    "reach": "n. 伸手可及的距离；能力所及的范围 / v. 到达；抵达",
+    "relative": "n. 亲属；亲戚 / adj. 相对的；比较的",
+    "restrict": "v. 限制；把……限制在",
+    "siren": "n. 警报器；汽笛 / 塞壬（神话）",
+    "stationary": "adj. 静止的；不动的",
+    "stationery": "n. 文具；信纸",
+    "structure": "n. 结构；构造 / v. 组织；安排",
+    "trade": "n. 贸易 / v. 做买卖；交易；用……换取",
+    "unconventional": "adj. 非传统的；非常规的",
+    "unnoticed": "adj. 未被注意到的",
+    "wrap": "n. 保密（under wraps） / v. 包；裹"
+  },
+  "POS": {
+    "alarm": [
+      "n",
+      "v"
+    ],
+    "alert": [
+      "adj",
+      "v",
+      "n"
+    ],
+    "alien": [
+      "n",
+      "adj"
+    ],
+    "alienate": [
+      "v"
+    ],
+    "assume": [
+      "v"
+    ],
+    "bilingual": [
+      "adj",
+      "n"
+    ],
+    "bridge": [
+      "n",
+      "v"
+    ],
+    "build": [
+      "v",
+      "n"
+    ],
+    "catch": [
+      "v",
+      "n"
+    ],
+    "confront": [
+      "v"
+    ],
+    "conservative": [
+      "adj",
+      "n"
+    ],
+    "conservatively": [
+      "adv"
+    ],
+    "contradict": [
+      "v"
+    ],
+    "convention": [
+      "n"
+    ],
+    "conventional": [
+      "adj"
+    ],
+    "costume": [
+      "n"
+    ],
+    "credit": [
+      "n",
+      "v"
+    ],
+    "date": [
+      "n",
+      "v"
+    ],
+    "decisive": [
+      "adj"
+    ],
+    "dexter": [
+      "adj"
+    ],
+    "dexterity": [
+      "n"
+    ],
+    "enclose": [
+      "v"
+    ],
+    "enough": [
+      "adj",
+      "adv"
+    ],
+    "equip": [
+      "v"
+    ],
+    "gap": [
+      "n"
+    ],
+    "hold": [
+      "v",
+      "n"
+    ],
+    "identical": [
+      "adj"
+    ],
+    "marine": [
+      "adj",
+      "n"
+    ],
+    "max": [
+      "n",
+      "adj",
+      "v"
+    ],
+    "monitor": [
+      "v",
+      "n"
+    ],
+    "monolingual": [
+      "adj",
+      "n"
+    ],
+    "nursing": [
+      "n",
+      "adj"
+    ],
+    "other-worldly": [
+      "adj"
+    ],
+    "outpace": [
+      "v"
+    ],
+    "pivot": [
+      "n",
+      "v"
+    ],
+    "pivotal": [
+      "adj"
+    ],
+    "practice": [
+      "n",
+      "v"
+    ],
+    "procrastinate": [
+      "v"
+    ],
+    "procrastination": [
+      "n"
+    ],
+    "profile": [
+      "n"
+    ],
+    "reach": [
+      "n",
+      "v"
+    ],
+    "relative": [
+      "n",
+      "adj"
+    ],
+    "restrict": [
+      "v"
+    ],
+    "siren": [
+      "n"
+    ],
+    "stationary": [
+      "adj"
+    ],
+    "stationery": [
+      "n"
+    ],
+    "structure": [
+      "n",
+      "v"
+    ],
+    "trade": [
+      "n",
+      "v"
+    ],
+    "unconventional": [
+      "adj"
+    ],
+    "unnoticed": [
+      "adj"
+    ],
+    "wrap": [
+      "n",
+      "v"
+    ]
+  },
+  "VARIANTS": {
+    "alerts": "alert",
+    "bilinguals": "bilingual",
+    "conservatives": "conservative",
+    "conventions": "convention",
+    "contradicted": "contradict",
+    "credited": "credit",
+    "dated": "date",
+    "enclosed": "enclose",
+    "equipping": "equip",
+    "gaps": "gap",
+    "held": "hold",
+    "marines": "marine",
+    "maxed": "max",
+    "monolinguals": "monolingual",
+    "outpaced": "outpace",
+    "procrastinated": "procrastinate",
+    "reached": "reach",
+    "traded": "trade",
+    "wrapped": "wrap",
+    "wraps": "wrap"
+  }
+}
