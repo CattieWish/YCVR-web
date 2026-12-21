@@ -1,0 +1,372 @@
+{
+  "BASE": [
+    "accommodate",
+    "accommodation",
+    "arise",
+    "bait",
+    "bind",
+    "bound",
+    "consequence",
+    "consequential",
+    "correspond",
+    "corresponding",
+    "dawn",
+    "drain",
+    "effect",
+    "evidence",
+    "evident",
+    "extend",
+    "extensive",
+    "extension",
+    "flexible",
+    "flexibly",
+    "fortune",
+    "further",
+    "gigabyte",
+    "gigafactory",
+    "gigahertz",
+    "gigawatt",
+    "green-washing",
+    "herb",
+    "herbal",
+    "hint",
+    "home",
+    "implication",
+    "layer",
+    "near",
+    "nearby",
+    "pin",
+    "pool",
+    "populate",
+    "population",
+    "quality",
+    "recommend",
+    "repurpose",
+    "rise",
+    "seal",
+    "self-fulfilling",
+    "settled",
+    "shine",
+    "stretch",
+    "substance",
+    "substantial",
+    "substantially",
+    "timing",
+    "trade-off",
+    "transition",
+    "translate",
+    "trend-setting",
+    "uninspiring",
+    "variation",
+    "vary",
+    "weighty",
+    "worldwide"
+  ],
+  "PLURAL": [
+    "herbs",
+    "implications"
+  ],
+  "THIRD": [
+    "binds"
+  ],
+  "ING": [],
+  "PAST": [
+    "baited",
+    "dawned",
+    "hinted",
+    "pinned",
+    "pooled",
+    "risen",
+    "sealed",
+    "shone",
+    "stretched",
+    "transitioned"
+  ],
+  "COMP": [],
+  "SUPER": [],
+  "DICT": {
+    "accommodate": "v. 容纳；为……提供住宿；适应；迁就",
+    "accommodation": "n. 住处；住宿",
+    "arise": "v. 出现；发生；由……引起",
+    "bait": "n. 鱼饵；诱饵 / v. 用饵引诱；故意激怒",
+    "bind": "v. 捆绑；约束；使承担义务",
+    "bound": "adj. 必定的；受约束的；开往……的 / v. 跳跃 / n. 界限",
+    "consequence": "n. 结果；后果；重要性",
+    "consequential": "adj. 重要的；有重大影响的",
+    "correspond": "v. 相符；一致；对应；通信",
+    "corresponding": "adj. 相应的；对应的；相符的",
+    "dawn": "n. 黎明；拂晓；开端 / v. 开始被理解；渐渐明白",
+    "drain": "v. 排空；排出；耗尽 / n. 排水管；下水道",
+    "effect": "n. 影响；效果；作用；生效（take effect）",
+    "evidence": "n. 证据；证明；迹象",
+    "evident": "adj. 明显的；清楚的",
+    "extend": "v. 延长；扩展；延伸",
+    "extensive": "adj. 广泛的；大量的；广阔的",
+    "extension": "n. 延期；延长；扩展",
+    "flexible": "adj. 灵活的；可变通的",
+    "flexibly": "adv. 灵活地；可变通地",
+    "fortune": "n. 财富；一大笔钱；运气；命运",
+    "further": "adj. 更多的；进一步的；更远的 / adv. 更远地；进一步地 / v. 促进；推动",
+    "gigabyte": "n. 吉字节；十亿字节",
+    "gigafactory": "n. 超级工厂；千兆工厂",
+    "gigahertz": "n. 吉赫兹；十亿赫兹",
+    "gigawatt": "n. 吉瓦；十亿瓦特",
+    "green-washing": "n. 漂绿；以环保为旗号的虚假宣传",
+    "herb": "n. 草本植物；香草",
+    "herbal": "adj. 草本的；香草的",
+    "hint": "n. 暗示；提示；迹象；少许 / v. 暗示；间接提示",
+    "home": "n. 家；所在地；栖息地 / adv. 回家；在家 / adj. 家庭的；家用的",
+    "implication": "n. 含义；暗示；可能的影响；后果",
+    "layer": "n. 层；层次 / v. 分层；层叠",
+    "near": "prep. 在……附近；靠近 / adj. 近的；接近的",
+    "nearby": "adj. 附近的 / adv. 在附近",
+    "pin": "v. 钉住；固定 / n. 别针；大头针",
+    "pool": "n. 水池；游泳池；共同资金 / v. 集中；共用",
+    "populate": "v. 居住于；构成……的人口；填充",
+    "population": "n. 人口；种群",
+    "quality": "n. 质量；品质；特征 / adj. 优质的；高质量的",
+    "recommend": "v. 建议；推荐；劝告",
+    "repurpose": "v. 改作他用；重新利用",
+    "rise": "v. 上升；增加；起立 / n. 上升；增加",
+    "seal": "v. 封住；密封；盖章；确认 / n. 印章；封条；海豹",
+    "self-fulfilling": "adj. 自我实现的；自我应验的",
+    "settled": "adj. 稳定的；安定的；已解决的；确定的",
+    "shine": "v. 发光；照亮；揭示 / n. 光泽",
+    "stretch": "v. 拉伸；伸展；延伸 / n. 一段时间；一片；一段路程",
+    "substance": "n. 物质；实质",
+    "substantial": "adj. 大量的；可观的；实质的；重大的；坚固的",
+    "substantially": "adv. 大量地；实质上",
+    "timing": "n. 时机；时间安排",
+    "trade-off": "n. 权衡；取舍；折中",
+    "transition": "n. 过渡；转变；过渡期 / v. 过渡；转变",
+    "translate": "v. 翻译；转化；转变",
+    "trend-setting": "adj. 引领潮流的；开创风尚的",
+    "uninspiring": "adj. 不鼓舞人心的；平淡无奇的",
+    "variation": "n. 变化；差异；变体",
+    "vary": "v. 变化；不同",
+    "weighty": "adj. 沉重的；重要的；有分量的",
+    "worldwide": "adj. 全世界的；全球的 / adv. 在全世界；遍及全球"
+  },
+  "POS": {
+    "accommodate": [
+      "v"
+    ],
+    "accommodation": [
+      "n"
+    ],
+    "arise": [
+      "v"
+    ],
+    "bait": [
+      "n",
+      "v"
+    ],
+    "bind": [
+      "v"
+    ],
+    "bound": [
+      "adj",
+      "v",
+      "n"
+    ],
+    "consequence": [
+      "n"
+    ],
+    "consequential": [
+      "adj"
+    ],
+    "correspond": [
+      "v"
+    ],
+    "corresponding": [
+      "adj"
+    ],
+    "dawn": [
+      "n",
+      "v"
+    ],
+    "drain": [
+      "v",
+      "n"
+    ],
+    "effect": [
+      "n"
+    ],
+    "evidence": [
+      "n"
+    ],
+    "evident": [
+      "adj"
+    ],
+    "extend": [
+      "v"
+    ],
+    "extensive": [
+      "adj"
+    ],
+    "extension": [
+      "n"
+    ],
+    "flexible": [
+      "adj"
+    ],
+    "flexibly": [
+      "adv"
+    ],
+    "fortune": [
+      "n"
+    ],
+    "further": [
+      "adj",
+      "adv",
+      "v"
+    ],
+    "gigabyte": [
+      "n"
+    ],
+    "gigafactory": [
+      "n"
+    ],
+    "gigahertz": [
+      "n"
+    ],
+    "gigawatt": [
+      "n"
+    ],
+    "green-washing": [
+      "n"
+    ],
+    "herb": [
+      "n"
+    ],
+    "herbal": [
+      "adj"
+    ],
+    "hint": [
+      "n",
+      "v"
+    ],
+    "home": [
+      "n",
+      "adv",
+      "adj"
+    ],
+    "implication": [
+      "n"
+    ],
+    "layer": [
+      "n",
+      "v"
+    ],
+    "near": [
+      "prep",
+      "adj"
+    ],
+    "nearby": [
+      "adj",
+      "adv"
+    ],
+    "pin": [
+      "v",
+      "n"
+    ],
+    "pool": [
+      "n",
+      "v"
+    ],
+    "populate": [
+      "v"
+    ],
+    "population": [
+      "n"
+    ],
+    "quality": [
+      "n",
+      "adj"
+    ],
+    "recommend": [
+      "v"
+    ],
+    "repurpose": [
+      "v"
+    ],
+    "rise": [
+      "v",
+      "n"
+    ],
+    "seal": [
+      "v",
+      "n"
+    ],
+    "self-fulfilling": [
+      "adj"
+    ],
+    "settled": [
+      "adj"
+    ],
+    "shine": [
+      "v",
+      "n"
+    ],
+    "stretch": [
+      "v",
+      "n"
+    ],
+    "substance": [
+      "n"
+    ],
+    "substantial": [
+      "adj"
+    ],
+    "substantially": [
+      "adv"
+    ],
+    "timing": [
+      "n"
+    ],
+    "trade-off": [
+      "n"
+    ],
+    "transition": [
+      "n",
+      "v"
+    ],
+    "translate": [
+      "v"
+    ],
+    "trend-setting": [
+      "adj"
+    ],
+    "uninspiring": [
+      "adj"
+    ],
+    "variation": [
+      "n"
+    ],
+    "vary": [
+      "v"
+    ],
+    "weighty": [
+      "adj"
+    ],
+    "worldwide": [
+      "adj",
+      "adv"
+    ]
+  },
+  "VARIANTS": {
+    "baited": "bait",
+    "binds": "bind",
+    "dawned": "dawn",
+    "herbs": "herb",
+    "hinted": "hint",
+    "implications": "implication",
+    "pinned": "pin",
+    "pooled": "pool",
+    "risen": "rise",
+    "sealed": "seal",
+    "shone": "shine",
+    "stretched": "stretch",
+    "transitioned": "transition"
+  }
+}
