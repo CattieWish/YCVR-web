@@ -143,6 +143,15 @@
       "pools": "pools_weekly_202623",
       "cloze": "cloze_weekly_202623",
       "material": "weekly_202623.md"
+    },
+    {
+      "id": "202624",
+      "short": "W17",
+      "title": "学期第 17 周词汇",
+      "subtitle": "2026 秋季学期 · 第 17 期",
+      "pools": "pools_weekly_202624",
+      "cloze": "cloze_weekly_202624",
+      "material": "weekly_202624.md"
     }
   ]
 }

@@ -1,0 +1,597 @@
+[
+  {
+    "q": "From his <span class='blank'>_____</span> on the cliff top, he had a good view of the harbor.",
+    "answer": "position",
+    "explain": "position n. 位置；立场；职位。",
+    "translation": "从悬崖顶上的<strong>位置</strong>，他可以清楚地看到港口。",
+    "pool": "BASE"
+  },
+  {
+    "q": "Large television screens were <span class='blank'>_____</span> at either end of the stadium.",
+    "answer": "positioned",
+    "explain": "position v. 安置；使处于。",
+    "translation": "大型电视屏幕被<strong>安置</strong>在体育场的两端。",
+    "pool": "PAST"
+  },
+  {
+    "q": "The ship lay at <span class='blank'>_____</span> two miles off the rocky coast.",
+    "answer": "anchor",
+    "explain": "anchor n. 锚。",
+    "translation": "船在离岩石海岸两英里处抛<strong>锚</strong>停泊。",
+    "pool": "BASE"
+  },
+  {
+    "q": "They <span class='blank'>_____</span> their ship in the river on a foggy morning.",
+    "answer": "anchored",
+    "explain": "anchor v. 抛锚；使固定。",
+    "translation": "在一个有雾的早晨，他们把船<strong>停泊</strong>在河里。",
+    "pool": "PAST"
+  },
+  {
+    "q": "Oil prices are expected to remain at <span class='blank'>_____</span> levels.",
+    "answer": "current",
+    "explain": "current adj. 当前的；现在的。",
+    "translation": "预计油价将保持在<strong>当前</strong>水平。",
+    "pool": "BASE"
+  },
+  {
+    "q": "To make an electromagnet you need to send a <span class='blank'>_____</span> through the wire.",
+    "answer": "current",
+    "explain": "current n. 电流；水流；趋势。",
+    "translation": "要制作电磁铁，你需要让<strong>电流</strong>通过导线。",
+    "pool": "BASE"
+  },
+  {
+    "q": "She's <span class='blank'>_____</span> working on a book about painters.",
+    "answer": "currently",
+    "explain": "currently adv. 目前；当前。",
+    "translation": "她<strong>目前</strong>正在写一本关于画家的书。",
+    "pool": "BASE"
+  },
+  {
+    "q": "They are not fully <span class='blank'>_____</span> about the changes.",
+    "answer": "informed",
+    "explain": "informed adj. 了解情况的；有知识的。",
+    "translation": "他们对这些变化并不完全<strong>了解</strong>。",
+    "pool": "BASE"
+  },
+  {
+    "q": "She was awarded the first prize in an essay <span class='blank'>_____</span>.",
+    "answer": "contest",
+    "explain": "contest n. 比赛；竞赛。",
+    "translation": "她在一次作文<strong>比赛</strong>中获得了一等奖。",
+    "pool": "BASE"
+  },
+  {
+    "q": "The party has decided not to <span class='blank'>_____</span> this election.",
+    "answer": "contest",
+    "explain": "contest v. 争夺；对……提出质疑。",
+    "translation": "该党已决定不参加这次选举的<strong>角逐</strong>。",
+    "pool": "BASE"
+  },
+  {
+    "q": "She is one of the most popular <span class='blank'>_____</span> in the current series.",
+    "answer": "contestants",
+    "explain": "contestant n. 参赛者；选手。",
+    "translation": "她是当前这一季中最受欢迎的<strong>参赛者</strong>之一。",
+    "pool": "PLURAL"
+  },
+  {
+    "q": "She is still <span class='blank'>_____</span> for a new job.",
+    "answer": "hunting",
+    "explain": "hunt v. 寻找；搜寻。",
+    "translation": "她仍在<strong>寻找</strong>一份新工作。",
+    "pool": "ING"
+  },
+  {
+    "q": "Hundreds have joined a police <span class='blank'>_____</span> for the missing teenager.",
+    "answer": "hunt",
+    "explain": "hunt n. 搜寻；寻找。",
+    "translation": "数百人加入了警方对失踪青少年的<strong>搜寻</strong>。",
+    "pool": "BASE"
+  },
+  {
+    "q": "The band has gone on tour to <span class='blank'>_____</span> their new album.",
+    "answer": "promote",
+    "explain": "promote v. 推广；促进；晋升。",
+    "translation": "乐队已经开始巡演来<strong>推广</strong>他们的新专辑。",
+    "pool": "BASE"
+  },
+  {
+    "q": "Her <span class='blank'>_____</span> to Sales Manager took everyone by surprise.",
+    "answer": "promotion",
+    "explain": "promotion n. 晋升；推广；促销。",
+    "translation": "她被<strong>提升</strong>为销售经理，这让所有人都感到意外。",
+    "pool": "BASE"
+  },
+  {
+    "q": "The bank has the option of accepting or <span class='blank'>_____</span> this offer.",
+    "answer": "rejecting",
+    "explain": "reject v. 拒绝；驳回。",
+    "translation": "银行可以选择接受或<strong>拒绝</strong>这一提议。",
+    "pool": "ING"
+  },
+  {
+    "q": "The shop sold <span class='blank'>_____</span> at a lower price.",
+    "answer": "rejects",
+    "explain": "reject n. 不合格品；被拒绝的人。",
+    "translation": "这家商店以较低的价格出售<strong>次品</strong>。",
+    "pool": "PLURAL"
+  },
+  {
+    "q": "Her proposal met with total <span class='blank'>_____</span> from the committee.",
+    "answer": "rejection",
+    "explain": "rejection n. 拒绝；否决。",
+    "translation": "她的提议遭到委员会的彻底<strong>否决</strong>。",
+    "pool": "BASE"
+  },
+  {
+    "q": "Wages in both sectors have followed a similar <span class='blank'>_____</span>.",
+    "answer": "pattern",
+    "explain": "pattern n. 模式；图案；方式。",
+    "translation": "两个部门的工资都遵循了相似的<strong>模式</strong>。",
+    "pool": "BASE"
+  },
+  {
+    "q": "He <span class='blank'>_____</span> himself upon a man he admired.",
+    "answer": "patterned",
+    "explain": "pattern v. 仿照；以图案装饰。",
+    "translation": "他<strong>仿效</strong>一位他敬佩的人。",
+    "pool": "PAST"
+  },
+  {
+    "q": "The restaurant <span class='blank'>_____</span> £40 for the set menu.",
+    "answer": "charges",
+    "explain": "charge v. 收费；控告；充电。",
+    "translation": "这家餐厅的套餐<strong>收费</strong>40英镑。",
+    "pool": "THIRD"
+  },
+  {
+    "q": "They were arrested on a <span class='blank'>_____</span> of murder.",
+    "answer": "charge",
+    "explain": "charge n. 费用；控告；掌管。",
+    "translation": "他们因谋杀<strong>罪名</strong>被捕。",
+    "pool": "BASE"
+  },
+  {
+    "q": "I kept the <span class='blank'>_____</span>, so I can return it if you don't like it.",
+    "answer": "receipt",
+    "explain": "receipt n. 收据；收到。",
+    "translation": "我保留了<strong>收据</strong>，所以如果你不喜欢可以退货。",
+    "pool": "BASE"
+  },
+  {
+    "q": "We have no way of <span class='blank'>_____</span> his story.",
+    "answer": "verifying",
+    "explain": "verify v. 核实；证实。",
+    "translation": "我们无法<strong>核实</strong>他的说法。",
+    "pool": "ING"
+  },
+  {
+    "q": "We need <span class='blank'>_____</span> of your name and address.",
+    "answer": "verification",
+    "explain": "verification n. 验证；核实。",
+    "translation": "我们需要<strong>核实</strong>您的姓名和地址。",
+    "pool": "BASE"
+  },
+  {
+    "q": "She has an <span class='blank'>_____</span> smile that makes everyone around her feel comfortable.",
+    "answer": "engaging",
+    "explain": "engaging adj. 有趣的；吸引人的。",
+    "translation": "她的笑容很<strong>迷人</strong>，让周围的每个人都感到自在。",
+    "pool": "BASE"
+  },
+  {
+    "q": "The company is offering a very <span class='blank'>_____</span> package to new employees.",
+    "answer": "attractive",
+    "explain": "attractive adj. 有吸引力的；好看的。",
+    "translation": "公司正在为新员工提供非常<strong>优厚</strong>的待遇方案。",
+    "pool": "BASE"
+  },
+  {
+    "q": "Teachers should learn when to <span class='blank'>_____</span> and when to let the students talk.",
+    "answer": "intervene",
+    "explain": "intervene v. 干预；介入。",
+    "translation": "老师应该学会何时<strong>介入</strong>，何时让学生自己讨论。",
+    "pool": "BASE"
+  },
+  {
+    "q": "I think we can safely <span class='blank'>_____</span> their objections as irrelevant.",
+    "answer": "dismiss",
+    "explain": "dismiss v. 不予考虑；驳回。",
+    "translation": "我认为我们可以放心地把他们的反对意见当作无关紧要而<strong>不予理会</strong>。",
+    "pool": "BASE"
+  },
+  {
+    "q": "You should try to stay <span class='blank'>_____</span> while driving at night.",
+    "answer": "alert",
+    "explain": "alert adj. 警觉的；留神的。",
+    "translation": "夜间开车时你应该尽量保持<strong>警觉</strong>。",
+    "pool": "BASE"
+  },
+  {
+    "q": "Police are warning the public to be on the <span class='blank'>_____</span> for suspicious packages.",
+    "answer": "alert",
+    "explain": "alert n. 警报；警戒。",
+    "translation": "警方提醒公众对可疑包裹保持<strong>警惕</strong>。",
+    "pool": "BASE"
+  },
+  {
+    "q": "The doctor <span class='blank'>_____</span> the nurses to the change in the patient's condition.",
+    "answer": "alerted",
+    "explain": "alert v. 使警觉；提醒。",
+    "translation": "病人情况变化时，医生<strong>提醒</strong>护士们注意。",
+    "pool": "PAST"
+  },
+  {
+    "q": "Drivers who try to avoid paying their fares could face <span class='blank'>_____</span> fines.",
+    "answer": "on-the-spot",
+    "explain": "on-the-spot adj. 现场的；当场的。",
+    "translation": "试图逃票的司机可能面临<strong>当场</strong>罚款。",
+    "pool": "BASE"
+  },
+  {
+    "q": "James was called to see the manager and got the job <span class='blank'>_____</span>.",
+    "answer": "on-the-spot",
+    "explain": "on-the-spot adv. 当场；立即。",
+    "translation": "詹姆斯被叫去见经理，<strong>当场</strong>就得到了那份工作。",
+    "pool": "BASE"
+  },
+  {
+    "q": "Someone has <span class='blank'>_____</span> the records, so I cannot make sense of them.",
+    "answer": "muddled",
+    "explain": "muddle v. 弄混；使混乱。",
+    "translation": "有人把记录<strong>弄乱</strong>了，所以我没法理清它们。",
+    "pool": "PAST"
+  },
+  {
+    "q": "My thoughts are all in a <span class='blank'>_____</span> after hearing so many different opinions.",
+    "answer": "muddle",
+    "explain": "muddle n. 混乱；困惑。",
+    "translation": "听了这么多不同的意见之后，我的思绪一片<strong>混乱</strong>。",
+    "pool": "BASE"
+  },
+  {
+    "q": "I didn't want to bother you with such a <span class='blank'>_____</span> matter.",
+    "answer": "trivial",
+    "explain": "trivial adj. 琐碎的；不重要的。",
+    "translation": "我不想拿这么<strong>琐碎</strong>的事情来烦你。",
+    "pool": "BASE"
+  },
+  {
+    "q": "He went into a long <span class='blank'>_____</span> about life in America.",
+    "answer": "monologue",
+    "explain": "monologue n. 独白；长篇大论。",
+    "translation": "他开始<strong>长篇大论</strong>地谈起美国的生活。",
+    "pool": "BASE"
+  },
+  {
+    "q": "The job requires a person who is good at <span class='blank'>_____</span>.",
+    "answer": "multitasking",
+    "explain": "multitasking n. 同时处理多项任务。",
+    "translation": "这份工作需要擅长<strong>同时处理多项任务</strong>的人。",
+    "pool": "BASE"
+  },
+  {
+    "q": "A man who spoke for the company said bad weather was partly to <span class='blank'>_____</span> for the delay.",
+    "answer": "blame",
+    "explain": "blame v. 责怪；把……归咎于（be to blame 对……负有责任）。",
+    "translation": "一位为公司发言的人说，坏天气对延误<strong>负有部分责任</strong>。",
+    "pool": "BASE"
+  },
+  {
+    "q": "Why do I always get the <span class='blank'>_____</span> for everything that goes wrong?",
+    "answer": "blame",
+    "explain": "blame n. 责任；责备。",
+    "translation": "为什么事情一出错，<strong>挨骂</strong>的总是我？",
+    "pool": "BASE"
+  },
+  {
+    "q": "These comments are not directly <span class='blank'>_____</span> to this question.",
+    "answer": "relevant",
+    "explain": "relevant adj. 相关的；切题的。",
+    "translation": "这些评论与这个问题并不直接<strong>相关</strong>。",
+    "pool": "BASE"
+  },
+  {
+    "q": "His age is completely <span class='blank'>_____</span> if he can do the job.",
+    "answer": "irrelevant",
+    "explain": "irrelevant adj. 不相关的；不重要的。",
+    "translation": "如果他能胜任这份工作，他的年龄就完全<strong>不重要</strong>。",
+    "pool": "BASE"
+  },
+  {
+    "q": "The <span class='blank'>_____</span> poor often feel let down by everyone around them.",
+    "answer": "urban",
+    "explain": "urban adj. 城市的；都市的。",
+    "translation": "<strong>城市</strong>贫民常常感到被周围所有人辜负。",
+    "pool": "BASE"
+  },
+  {
+    "q": "Class work is taken into <span class='blank'>_____</span> as well as exam results.",
+    "answer": "account",
+    "explain": "account n. 考虑；顾及（take... into account 把……考虑在内）。",
+    "translation": "平时作业和考试成绩都会被<strong>考虑</strong>在内。",
+    "pool": "BASE"
+  },
+  {
+    "q": "She was <span class='blank'>_____</span> a very clever woman by all who knew her work.",
+    "answer": "accounted",
+    "explain": "account v. 认为；视为。",
+    "translation": "所有了解她工作的人都<strong>认为</strong>她是个非常聪明的女人。",
+    "pool": "PAST"
+  },
+  {
+    "q": "She felt the <span class='blank'>_____</span> of his arms around her.",
+    "answer": "warmth",
+    "explain": "warmth n. 温暖；暖意。",
+    "translation": "她感受到他双臂环抱的<strong>温暖</strong>。",
+    "pool": "BASE"
+  },
+  {
+    "q": "You're so cold, come and <span class='blank'>_____</span> your hands by the fire.",
+    "answer": "warm",
+    "explain": "warm v. 使暖和；变暖。",
+    "translation": "你太冷了，过来在火边<strong>暖暖手</strong>。",
+    "pool": "BASE"
+  },
+  {
+    "q": "The bread should stay <span class='blank'>_____</span> for at least half an hour.",
+    "answer": "warm",
+    "explain": "warm adj. 温暖的；暖和的。",
+    "translation": "面包应该至少能<strong>保温</strong>半小时。",
+    "pool": "BASE"
+  },
+  {
+    "q": "They <span class='blank'>_____</span> moving to a bigger place by the end of the year.",
+    "answer": "anticipate",
+    "explain": "anticipate v. 预计；预料。",
+    "translation": "他们<strong>预计</strong>年底前会搬到更大的地方。",
+    "pool": "BASE"
+  },
+  {
+    "q": "He bought extra food in <span class='blank'>_____</span> of more people coming than he'd invited.",
+    "answer": "anticipation",
+    "explain": "anticipation n. 期待；预期。",
+    "translation": "他<strong>预计</strong>来的人会比邀请的多，所以多买了食物。",
+    "pool": "BASE"
+  },
+  {
+    "q": "The plan is to <span class='blank'>_____</span> children with special needs into ordinary schools.",
+    "answer": "integrate",
+    "explain": "integrate v. 使融入；使成为一体。",
+    "translation": "这项计划旨在让有特殊需要的儿童<strong>融入</strong>普通学校。",
+    "pool": "BASE"
+  },
+  {
+    "q": "The family is supported by its <span class='blank'>_____</span> into a wider social network.",
+    "answer": "integration",
+    "explain": "integration n. 融合；一体化。",
+    "translation": "家庭因<strong>融入</strong>更广泛的社会网络而得到支持。",
+    "pool": "BASE"
+  },
+  {
+    "q": "Looking down from the seventh floor balcony gave them a <span class='blank'>_____</span> view of the street below.",
+    "answer": "bird’s-eye",
+    "explain": "bird’s-eye adj. 鸟瞰的；俯视的。",
+    "translation": "从七楼阳台向下看，他们得以<strong>鸟瞰</strong>下方的街道。",
+    "pool": "BASE"
+  },
+  {
+    "q": "They conducted a <span class='blank'>_____</span> campaign against tax fraud.",
+    "answer": "vigorous",
+    "explain": "vigorous adj. 充满活力的；强有力的。",
+    "translation": "他们开展了一场打击税务欺诈的<strong>有力</strong>运动。",
+    "pool": "BASE"
+  },
+  {
+    "q": "Scientists are seeking a drug able to prolong life and youthful <span class='blank'>_____</span>.",
+    "answer": "vigor",
+    "explain": "vigor n. 活力；精力。",
+    "translation": "科学家们正在寻找一种能够延长寿命、保持青春<strong>活力</strong>的药物。",
+    "pool": "BASE"
+  },
+  {
+    "q": "The university has a <span class='blank'>_____</span> tradition of welcoming students from overseas.",
+    "answer": "well-established",
+    "explain": "well-established adj. 地位稳固的；确立已久的。",
+    "translation": "这所大学有着欢迎海外学生的<strong>悠久</strong>传统。",
+    "pool": "BASE"
+  },
+  {
+    "q": "Chronic illness and medical <span class='blank'>_____</span> can affect a child’s school attendance.",
+    "answer": "conditions",
+    "explain": "condition n. 疾病；健康状况。",
+    "translation": "慢性疾病和长期的<strong>健康问题</strong>会影响孩子的上学出勤。",
+    "pool": "PLURAL"
+  },
+  {
+    "q": "She has been <span class='blank'>_____</span> by a leg injury for several weeks.",
+    "answer": "bothered",
+    "explain": "bother v. 使烦恼；困扰。",
+    "translation": "她因腿部受伤而<strong>烦恼</strong>了好几个星期。",
+    "pool": "PAST"
+  },
+  {
+    "q": "The law applies both to individuals and to <span class='blank'>_____</span> bodies.",
+    "answer": "corporate",
+    "explain": "corporate adj. 公司的；法人的。",
+    "translation": "这项法律既适用于个人，也适用于<strong>法人</strong>团体。",
+    "pool": "BASE"
+  },
+  {
+    "q": "Major loans like these always come with <span class='blank'>_____</span>.",
+    "answer": "strings",
+    "explain": "string n. 附带条件；限制。",
+    "translation": "像这样的大额贷款总是<strong>附带条件</strong>的。",
+    "pool": "PLURAL"
+  },
+  {
+    "q": "He <span class='blank'>_____</span> the lights across the yard for the evening party.",
+    "answer": "strung",
+    "explain": "string v. 用绳串起；悬挂。",
+    "translation": "他把灯<strong>串挂</strong>在院子里，为晚会做准备。",
+    "pool": "PAST"
+  },
+  {
+    "q": "The children fed the <span class='blank'>_____</span> in the park after lunch.",
+    "answer": "ducks",
+    "explain": "duck n. 鸭子。",
+    "translation": "午饭后，孩子们在公园里喂<strong>鸭子</strong>。",
+    "pool": "PLURAL"
+  },
+  {
+    "q": "He had to <span class='blank'>_____</span> as he came through the low doorway.",
+    "answer": "duck",
+    "explain": "duck v. 迅速低头；躲避。",
+    "translation": "他穿过低矮的门洞时不得不<strong>迅速低下头</strong>。",
+    "pool": "BASE"
+  },
+  {
+    "q": "The whole family <span class='blank'>_____</span> together at Ray’s home for the holiday.",
+    "answer": "gathered",
+    "explain": "gather v. 聚集；集合。",
+    "translation": "全家人<strong>聚在</strong>雷的家里共度假期。",
+    "pool": "PAST"
+  },
+  {
+    "q": "He was asked to speak at a <span class='blank'>_____</span> of religious leaders.",
+    "answer": "gathering",
+    "explain": "gathering n. 聚会；集会。",
+    "translation": "他被邀请在宗教领袖的<strong>聚会</strong>上发言。",
+    "pool": "BASE"
+  },
+  {
+    "q": "Her evidence suggests a different <span class='blank'>_____</span> of the events.",
+    "answer": "interpretation",
+    "explain": "interpretation n. 解释；理解。",
+    "translation": "她的证据表明对这些事件可以有不同的<strong>解读</strong>。",
+    "pool": "BASE"
+  },
+  {
+    "q": "The data can be <span class='blank'>_____</span> in many different ways.",
+    "answer": "interpreted",
+    "explain": "interpret v. 解释；理解。",
+    "translation": "这些数据可以从许多不同的角度来<strong>解读</strong>。",
+    "pool": "PAST"
+  },
+  {
+    "q": "The course was too narrow and too <span class='blank'>_____</span>.",
+    "answer": "rigid",
+    "explain": "rigid adj. 严格的；死板的；不易改变的。",
+    "translation": "这门课程范围太窄，也太<strong>死板</strong>。",
+    "pool": "BASE"
+  },
+  {
+    "q": "We can be <span class='blank'>_____</span> about your starting date.",
+    "answer": "flexible",
+    "explain": "flexible adj. 灵活的；可变通的。",
+    "translation": "你的开始日期我们可以<strong>灵活</strong>处理。",
+    "pool": "BASE"
+  },
+  {
+    "q": "This decision is likely to <span class='blank'>_____</span> a lot of people.",
+    "answer": "upset",
+    "explain": "upset v. 使心烦；使难过。",
+    "translation": "这个决定可能会让很多人感到<strong>心烦</strong>。",
+    "pool": "BASE"
+  },
+  {
+    "q": "The event had left him clearly angry and <span class='blank'>_____</span>.",
+    "answer": "upset",
+    "explain": "upset adj. 心烦的；难过的。",
+    "translation": "这件事让他明显又生气又<strong>难过</strong>。",
+    "pool": "BASE"
+  },
+  {
+    "q": "The changes caused a lot of <span class='blank'>_____</span> among the staff.",
+    "answer": "upset",
+    "explain": "upset n. 心烦；不安；混乱。",
+    "translation": "这些变化在员工中引起了很多<strong>不安</strong>。",
+    "pool": "BASE"
+  },
+  {
+    "q": "Installing a smart <span class='blank'>_____</span> lets you see how much water you use right now.",
+    "answer": "meter",
+    "explain": "meter n. 仪表；计量器。",
+    "translation": "安装智能<strong>水表</strong>可以让你马上看到用了多少水。",
+    "pool": "BASE"
+  },
+  {
+    "q": "Only a third of these homes thought it was fair to <span class='blank'>_____</span> their water.",
+    "answer": "meter",
+    "explain": "meter v. 用仪表测量。",
+    "translation": "这些家庭中只有三分之一认为<strong>用水表计量</strong>用水是合理的。",
+    "pool": "BASE"
+  },
+  {
+    "q": "Foreign investment has been a <span class='blank'>_____</span> to the industry.",
+    "answer": "stimulus",
+    "explain": "stimulus n. 刺激物；促进因素。",
+    "translation": "外国投资一直是该行业的<strong>促进因素</strong>。",
+    "pool": "BASE"
+  },
+  {
+    "q": "The caffeine in coffee and tea is a mild <span class='blank'>_____</span>.",
+    "answer": "stimulant",
+    "explain": "stimulant n. 兴奋剂；刺激物。",
+    "translation": "咖啡和茶中的咖啡因是一种温和的<strong>兴奋剂</strong>。",
+    "pool": "BASE"
+  },
+  {
+    "q": "The government plans to cut taxes in order to <span class='blank'>_____</span> the economy.",
+    "answer": "stimulate",
+    "explain": "stimulate v. 刺激；促进；激发。",
+    "translation": "政府计划减税以<strong>刺激</strong>经济。",
+    "pool": "BASE"
+  },
+  {
+    "q": "We sat by the river and watched the <span class='blank'>_____</span>.",
+    "answer": "sunset",
+    "explain": "sunset n. 日落；傍晚；晚霞。",
+    "translation": "我们坐在河边看<strong>日落</strong>。",
+    "pool": "BASE"
+  },
+  {
+    "q": "The company moved to a <span class='blank'>_____</span> pay system last year.",
+    "answer": "skill-driven",
+    "explain": "skill-driven adj. 技能驱动的；以技能为导向的。",
+    "translation": "公司去年转向了<strong>以技能为导向</strong>的薪酬体系。",
+    "pool": "BASE"
+  },
+  {
+    "q": "The <span class='blank'>_____</span> nature of news leaves some stories unreported.",
+    "answer": "market-driven",
+    "explain": "market-driven adj. 市场驱动的；市场导向的。",
+    "translation": "新闻的<strong>市场驱动</strong>本质导致一些故事未被报道。",
+    "pool": "BASE"
+  },
+  {
+    "q": "It's so cold that even the river has <span class='blank'>_____</span>.",
+    "answer": "frozen",
+    "explain": "freeze v. 结冰；冻结。",
+    "translation": "天太冷了，连河都<strong>结冰</strong>了。",
+    "pool": "PAST"
+  },
+  {
+    "q": "The government has announced a <span class='blank'>_____</span> on public spending.",
+    "answer": "freeze",
+    "explain": "freeze n. 冻结；停止（增加或变动）。",
+    "translation": "政府已宣布<strong>冻结</strong>公共开支。",
+    "pool": "BASE"
+  },
+  {
+    "q": "All I had in the freezer was a couple of <span class='blank'>_____</span> pizzas.",
+    "answer": "frozen",
+    "explain": "frozen adj. 冷冻的；结冰的。",
+    "translation": "我冰箱里只有几个<strong>冷冻</strong>披萨。",
+    "pool": "BASE"
+  },
+  {
+    "q": "She's a <span class='blank'>_____</span> child and popular with everyone.",
+    "answer": "lively",
+    "explain": "lively adj. 活泼的；充满活力的。",
+    "translation": "她是个<strong>活泼</strong>的孩子，很受大家欢迎。",
+    "pool": "BASE"
+  }
+]

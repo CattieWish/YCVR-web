@@ -1,0 +1,428 @@
+{
+  "BASE": [
+    "account",
+    "alert",
+    "anchor",
+    "anticipate",
+    "anticipation",
+    "attractive",
+    "bird’s-eye",
+    "blame",
+    "bother",
+    "charge",
+    "condition",
+    "contest",
+    "contestant",
+    "corporate",
+    "current",
+    "currently",
+    "data-driven",
+    "dismiss",
+    "duck",
+    "engaging",
+    "flexible",
+    "freeze",
+    "frozen",
+    "gather",
+    "gathering",
+    "hunt",
+    "informed",
+    "integrate",
+    "integration",
+    "interpret",
+    "interpretation",
+    "intervene",
+    "irrelevant",
+    "lively",
+    "magic bullet",
+    "market-driven",
+    "meter",
+    "monolingual",
+    "monologue",
+    "monotasking",
+    "muddle",
+    "multitasking",
+    "on-the-spot",
+    "pattern",
+    "position",
+    "promote",
+    "promotion",
+    "receipt",
+    "reject",
+    "rejection",
+    "relevant",
+    "rigid",
+    "skill-driven",
+    "stimulant",
+    "stimulate",
+    "stimulus",
+    "string",
+    "sunset",
+    "technology-driven",
+    "trivial",
+    "upset",
+    "urban",
+    "verification",
+    "verify",
+    "vigor",
+    "vigorous",
+    "warm",
+    "warmth",
+    "well-established"
+  ],
+  "PLURAL": [
+    "conditions",
+    "contestants",
+    "ducks",
+    "rejects",
+    "stimuli",
+    "strings"
+  ],
+  "THIRD": [
+    "charges"
+  ],
+  "ING": [
+    "hunting",
+    "rejecting",
+    "verifying"
+  ],
+  "PAST": [
+    "accounted",
+    "alerted",
+    "anchored",
+    "bothered",
+    "frozen",
+    "gathered",
+    "interpreted",
+    "muddled",
+    "patterned",
+    "positioned",
+    "strung"
+  ],
+  "COMP": [],
+  "SUPER": [],
+  "DICT": {
+    "account": "n. 考虑；顾及（take... into account 把……考虑在内） / v. 认为；视为",
+    "alert": "adj. 警觉的；留神的 / n. 警报；警戒 / v. 使警觉；提醒",
+    "anchor": "n. 锚 / v. 抛锚；使固定",
+    "anticipate": "v. 预计；预料",
+    "anticipation": "n. 期待；预期",
+    "attractive": "adj. 有吸引力的；好看的",
+    "bird’s-eye": "adj. 鸟瞰的；俯视的",
+    "blame": "v. 责怪；把……归咎于（be to blame 对……负有责任） / n. 责任；责备",
+    "bother": "v. 使烦恼；困扰",
+    "charge": "v. 收费；控告；充电 / n. 费用；控告；掌管",
+    "condition": "n. 疾病；健康状况",
+    "contest": "n. 比赛；竞赛 / v. 争夺；对……提出质疑",
+    "contestant": "n. 参赛者；选手",
+    "corporate": "adj. 公司的；法人的",
+    "current": "adj. 当前的；现在的 / n. 电流；水流；趋势",
+    "currently": "adv. 目前；当前",
+    "data-driven": "adj. 数据驱动的；以数据为依据的",
+    "dismiss": "v. 不予考虑；驳回",
+    "duck": "n. 鸭子 / v. 迅速低头；躲避",
+    "engaging": "adj. 有趣的；吸引人的",
+    "flexible": "adj. 灵活的；可变通的",
+    "freeze": "v. 结冰；冻结 / n. 冻结；停止（增加或变动）",
+    "frozen": "adj. 冷冻的；结冰的",
+    "gather": "v. 聚集；集合",
+    "gathering": "n. 聚会；集会",
+    "hunt": "v. 寻找；搜寻 / n. 搜寻；寻找",
+    "informed": "adj. 了解情况的；有知识的",
+    "integrate": "v. 使融入；使成为一体",
+    "integration": "n. 融合；一体化",
+    "interpret": "v. 解释；理解",
+    "interpretation": "n. 解释；理解",
+    "intervene": "v. 干预；介入",
+    "irrelevant": "adj. 不相关的；不重要的",
+    "lively": "adj. 活泼的；充满活力的",
+    "magic bullet": "n. 灵丹妙药；万灵药",
+    "market-driven": "adj. 市场驱动的；市场导向的",
+    "meter": "n. 仪表；计量器 / v. 用仪表测量",
+    "monolingual": "adj. 单语的；只说一种语言的",
+    "monologue": "n. 独白；长篇大论",
+    "monotasking": "n. 单任务处理；一次只做一件事",
+    "muddle": "v. 弄混；使混乱 / n. 混乱；困惑",
+    "multitasking": "n. 同时处理多项任务",
+    "on-the-spot": "adj. 现场的；当场的 / adv. 当场；立即",
+    "pattern": "n. 模式；图案；方式 / v. 仿照；以图案装饰",
+    "position": "n. 位置；立场；职位 / v. 安置；使处于",
+    "promote": "v. 推广；促进；晋升",
+    "promotion": "n. 晋升；推广；促销",
+    "receipt": "n. 收据；收到",
+    "reject": "v. 拒绝；驳回 / n. 不合格品；被拒绝的人",
+    "rejection": "n. 拒绝；否决",
+    "relevant": "adj. 相关的；切题的",
+    "rigid": "adj. 严格的；死板的；不易改变的",
+    "skill-driven": "adj. 技能驱动的；以技能为导向的",
+    "stimulant": "n. 兴奋剂；刺激物",
+    "stimulate": "v. 刺激；促进；激发",
+    "stimulus": "n. 刺激物；促进因素",
+    "string": "n. 附带条件；限制 / v. 用绳串起；悬挂",
+    "sunset": "n. 日落；傍晚；晚霞",
+    "technology-driven": "adj. 技术驱动的；以技术为导向的",
+    "trivial": "adj. 琐碎的；不重要的",
+    "upset": "v. 使心烦；使难过 / adj. 心烦的；难过的 / n. 心烦；不安；混乱",
+    "urban": "adj. 城市的；都市的",
+    "verification": "n. 验证；核实",
+    "verify": "v. 核实；证实",
+    "vigor": "n. 活力；精力",
+    "vigorous": "adj. 充满活力的；强有力的",
+    "warm": "v. 使暖和；变暖 / adj. 温暖的；暖和的",
+    "warmth": "n. 温暖；暖意",
+    "well-established": "adj. 地位稳固的；确立已久的"
+  },
+  "POS": {
+    "account": [
+      "n",
+      "v"
+    ],
+    "alert": [
+      "adj",
+      "n",
+      "v"
+    ],
+    "anchor": [
+      "n",
+      "v"
+    ],
+    "anticipate": [
+      "v"
+    ],
+    "anticipation": [
+      "n"
+    ],
+    "attractive": [
+      "adj"
+    ],
+    "bird’s-eye": [
+      "adj"
+    ],
+    "blame": [
+      "v",
+      "n"
+    ],
+    "bother": [
+      "v"
+    ],
+    "charge": [
+      "v",
+      "n"
+    ],
+    "condition": [
+      "n"
+    ],
+    "contest": [
+      "n",
+      "v"
+    ],
+    "contestant": [
+      "n"
+    ],
+    "corporate": [
+      "adj"
+    ],
+    "current": [
+      "adj",
+      "n"
+    ],
+    "currently": [
+      "adv"
+    ],
+    "data-driven": [
+      "adj"
+    ],
+    "dismiss": [
+      "v"
+    ],
+    "duck": [
+      "n",
+      "v"
+    ],
+    "engaging": [
+      "adj"
+    ],
+    "flexible": [
+      "adj"
+    ],
+    "freeze": [
+      "v",
+      "n"
+    ],
+    "frozen": [
+      "adj"
+    ],
+    "gather": [
+      "v"
+    ],
+    "gathering": [
+      "n"
+    ],
+    "hunt": [
+      "v",
+      "n"
+    ],
+    "informed": [
+      "adj"
+    ],
+    "integrate": [
+      "v"
+    ],
+    "integration": [
+      "n"
+    ],
+    "interpret": [
+      "v"
+    ],
+    "interpretation": [
+      "n"
+    ],
+    "intervene": [
+      "v"
+    ],
+    "irrelevant": [
+      "adj"
+    ],
+    "lively": [
+      "adj"
+    ],
+    "magic bullet": [
+      "n"
+    ],
+    "market-driven": [
+      "adj"
+    ],
+    "meter": [
+      "n",
+      "v"
+    ],
+    "monolingual": [
+      "adj"
+    ],
+    "monologue": [
+      "n"
+    ],
+    "monotasking": [
+      "n"
+    ],
+    "muddle": [
+      "v",
+      "n"
+    ],
+    "multitasking": [
+      "n"
+    ],
+    "on-the-spot": [
+      "adj",
+      "adv"
+    ],
+    "pattern": [
+      "n",
+      "v"
+    ],
+    "position": [
+      "n",
+      "v"
+    ],
+    "promote": [
+      "v"
+    ],
+    "promotion": [
+      "n"
+    ],
+    "receipt": [
+      "n"
+    ],
+    "reject": [
+      "v",
+      "n"
+    ],
+    "rejection": [
+      "n"
+    ],
+    "relevant": [
+      "adj"
+    ],
+    "rigid": [
+      "adj"
+    ],
+    "skill-driven": [
+      "adj"
+    ],
+    "stimulant": [
+      "n"
+    ],
+    "stimulate": [
+      "v"
+    ],
+    "stimulus": [
+      "n"
+    ],
+    "string": [
+      "n",
+      "v"
+    ],
+    "sunset": [
+      "n"
+    ],
+    "technology-driven": [
+      "adj"
+    ],
+    "trivial": [
+      "adj"
+    ],
+    "upset": [
+      "v",
+      "adj",
+      "n"
+    ],
+    "urban": [
+      "adj"
+    ],
+    "verification": [
+      "n"
+    ],
+    "verify": [
+      "v"
+    ],
+    "vigor": [
+      "n"
+    ],
+    "vigorous": [
+      "adj"
+    ],
+    "warm": [
+      "v",
+      "adj"
+    ],
+    "warmth": [
+      "n"
+    ],
+    "well-established": [
+      "adj"
+    ]
+  },
+  "VARIANTS": {
+    "accounted": "account",
+    "alerted": "alert",
+    "anchored": "anchor",
+    "bothered": "bother",
+    "charges": "charge",
+    "conditions": "condition",
+    "contestants": "contestant",
+    "ducks": "duck",
+    "frozen": "freeze",
+    "gathered": "gather",
+    "hunting": "hunt",
+    "interpreted": "interpret",
+    "muddled": "muddle",
+    "patterned": "pattern",
+    "positioned": "position",
+    "rejecting": "reject",
+    "rejects": "reject",
+    "stimuli": "stimulus",
+    "strings": "string",
+    "strung": "string",
+    "verifying": "verify"
+  }
+}
